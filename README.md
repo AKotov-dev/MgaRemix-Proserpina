@@ -63,26 +63,27 @@ Built using the [MgaRemix](https://github.com/AKotov-dev/MgaRemix-Tools) framewo
 
 ### Other Software:
 
++ [ADBManager + android-udev-rules (Android device management via ADB)](https://github.com/AKotov-dev/adbmanager)
 + [DNSCrypt-GUI](https://github.com/AKotov-dev/dnscrypt-gui)
 + [DPN-Client (Deeper Network client)](https://github.com/AKotov-dev/DPN-client)
-+ [WarpGUI (GUI for Cloudflare ™ WARP)](https://github.com/AKotov-dev/warpgui)
++ [encrypt-decrypt (Symmetric AES-256 file/folder encryption)](https://github.com/AKotov-dev/encrypt-decrypt)
++ [IPsecCaManager (NM: L2TP/IPsec & IKEv2/IPsec)](https://github.com/AKotov-dev/IPsecCaManager)
 + [Juggler (VPN Switch)](https://github.com/AKotov-dev/juggler)
 + [Lovpn (.ovpn Loader)](https://github.com/AKotov-dev/lovpn)
-+ [Luntik (OpenVPN Connector)](https://github.com/AKotov-dev/luntikwg)
++ [LUKSKey (Change LUKS encrypted partition keys)](https://github.com/AKotov-dev/LUKSKey)
++ [Luntik (OpenVPN Connector)](https://github.com/AKotov-dev/luntik)
 + [LuntikWG (WireGuard Connector)](https://github.com/AKotov-dev/luntikwg)
++ [MyTunnel - Simple SSH tunnel manager](https://github.com/AKotov-dev/MyTunnel)
 + [OpenVPN-GUI (Classic)](https://github.com/AKotov-dev/OpenVPN-GUI)
 + [ProtonVPN-GUI (ZoogVPN and similar)](https://github.com/AKotov-dev/protonvpn-gui)
 + [SSHProxy (localhost:8080)](https://github.com/AKotov-dev/SSHProxy)
 + [SShuttle-GUI (VPS integration)](https://github.com/AKotov-dev/SShuttle-GUI)
 + [SS-Obfuscator (Shadowsocks client and server with obfuscation)](https://github.com/AKotov-dev/SS-Obfuscator)
-+ [TOTPgen (Simple TOTP/HOTP Password Generator)](https://github.com/AKotov-dev/TOTPgen)
 + [SSTP-Connector (Secure Socket Tunneling Protocol)](https://github.com/AKotov-dev/SSTP-Connector)
-+ [IPsecCaManager (NM: L2TP/IPsec & IKEv2/IPsec)](https://github.com/AKotov-dev/IPsecCaManager)
-+ [XRayGUI (Proxy connector: vless, vmess, ss, trojan)](https://github.com/AKotov-dev/XRayGUI) - archived
-+ [LUKSKey (Change LUKS encrypted partition keys)](https://github.com/AKotov-dev/LUKSKey)
-+ [encrypt-decrypt (Symmetric AES-256 file/folder encryption)](https://github.com/AKotov-dev/encrypt-decrypt)
-+ [ADBManager + android-udev-rules (Android device management via ADB)](https://github.com/AKotov-dev/adbmanager)
++ [TOTPgen (Simple TOTP/HOTP Password Generator)](https://github.com/AKotov-dev/TOTPgen)
++ [WarpGUI (GUI for Cloudflare ™ WARP)](https://github.com/AKotov-dev/warpgui)
 + [XDE-Proxy-GUI (Proxy manager with live switching for XFCE, LXDE and LXQt)](https://github.com/AKotov-dev/xde-proxy-gui)
++ [XRayGUI (Proxy connector: vless, vmess, ss, trojan)](https://github.com/AKotov-dev/XRayGUI) - archived
 + …and more.
 
 ---
