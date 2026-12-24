@@ -1,6 +1,4 @@
-[1940's Vintage Jazz](https://www.youtube.com/watch?v=XJGmb4hUmO0&t=0s)
-
-# ![](./png/snowflake32-6.png) MgaRemix-Proserpina
+# MgaRemix-Proserpina
 
 **Release-10 (UPD: 241226):** [MgaRemix-10-Proserpina-RU](https://drive.google.com/drive/folders/174Cya1NIWOag4BRP0PYgXrT8Jtn1djym?usp=drive_link)
 
