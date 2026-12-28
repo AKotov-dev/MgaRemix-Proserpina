@@ -1,13 +1,13 @@
 # MgaRemix-Proserpina
 
-**Release-10 (UPD: 241226):** [MgaRemix-10-Proserpina-RU](https://drive.google.com/drive/folders/174Cya1NIWOag4BRP0PYgXrT8Jtn1djym?usp=drive_link)
+**Release-10 (UPD: 281226):** [MgaRemix-10-Proserpina-RU](https://drive.google.com/drive/folders/174Cya1NIWOag4BRP0PYgXrT8Jtn1djym?usp=drive_link)
 
 + Kernel: **6.18.64**
 + Desktop: Budgie-10.9.4 (upd: 160626)
 + Browser: **Brave-1.101.68** + WebRTC Leak Shield
 + [Безопасные сертификаты Минцифры](https://github.com/AKotov-dev/russiancrt)
 + **Amnezia-5.1.1.10**, **DNSCrypt-GUI-1.7**, SS-Cloak-0.6, **HyBridge-0.6**
-+ ADBManager-4.1, TOTPgen-0.9, **WDGUI-0.5**, **SShuttle-GUI-0.5**, **MyTunnel-0.4**
++ ADBManager-4.1, TOTPgen-0.9, **WDGUI-0.5**, **SShuttle-GUI-0.5**, **MyTunnel-0.4**, **SReality-0.4**
 + **android-tools-37.0.1**, **rootcerts-20261113.00**, **sstp-client-1.0.22**, NaiveGUI-0.6.3, **Hiddify-5.9.15**
 + **Photoflare-1.7.6** (Qt6, gmic-qt filter suite, full Russian translation) and much more...
 
